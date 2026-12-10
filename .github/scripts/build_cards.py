@@ -2,7 +2,6 @@
 
 Edit the text below and run:  python .github/scripts/build_cards.py
 """
-import math
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -10,32 +9,43 @@ OUT = Path(__file__).resolve().parents[2] / "assets"
 
 # ---------------------------------------------------------------- content
 NAME = "Srija Chittaluru"
-KICKER = "PYTHON  ·  BACKEND  ·  GENERATIVE AI"
+KICKER = "BACKEND ENGINEER  ·  PYTHON  ·  POSTGRESQL"
 SUBTITLE = "B.Tech CSE (Data Science)  ·  R.V.R. & J.C. College of Engineering"
-PILL = "Building LLM apps, RAG and AI-agent testing"
+PILL = "Open to backend engineering roles"
 
-ABOUT_TITLE = "Python developer, backend + GenAI"
+ABOUT_TITLE = "Backend engineer, Python first"
 ABOUT_ROWS = [
-    ("Now", "Testing chat and voice AI agents before release"),
-    ("Builds", "FastAPI + PostgreSQL backends, LLM pipelines, RAG"),
-    ("Cares about", "Evaluation, citations and tests that catch regressions"),
+    ("Now", "Building FastAPI services backed by PostgreSQL"),
+    ("Strengths", "API design, async Python, durable workflows"),
+    ("Data", "SQL, schema design, SQLAlchemy, Alembic"),
+    ("Also", "LLM features inside real backends (RAG)"),
     ("Education", "B.Tech CSE (Data Science), CGPA 9.28 / 10"),
-    ("Open to", "Backend and GenAI roles, happy to relocate"),
+    ("Open to", "Backend engineering roles, happy to relocate"),
 ]
 
 CODE_FILE = "SRIJA.PY"
 # (indent, [(token, kind), ...]) kinds: kw, cls, fn, str, op, txt, com
 CODE = [
     (0, [("class", "kw"), (" ", "txt"), ("Srija", "cls"), (":", "op")]),
-    (1, [("role", "txt"), ("    = ", "op"), ('"Python Developer"', "str")]),
-    (1, [("backend", "txt"), (" = ", "op"), ('["FastAPI", "PostgreSQL",', "str")]),
-    (1, [("           ", "txt"), ('"Temporal", "asyncio"]', "str")]),
-    (1, [("genai", "txt"), ("   = ", "op"), ('["RAG", "LLM-as-a-Judge",', "str")]),
-    (1, [("           ", "txt"), ('"Structured Outputs"]', "str")]),
+    (1, [("role", "txt"), ("   = ", "op"), ('"Backend Engineer"', "str")]),
+    (1, [("lang", "txt"), ("   = ", "op"), ('["Python", "SQL", "TypeScript"]', "str")]),
+    (1, [("stack", "txt"), ("  = ", "op"), ('["FastAPI", "PostgreSQL",', "str")]),
+    (1, [("          ", "txt"), ('"Temporal", "Docker"]', "str")]),
+    (1, [("extras", "txt"), (" = ", "op"), ('["asyncio", "WebSockets", "RAG"]', "str")]),
     (0, []),
-    (1, [("def", "kw"), (" ", "txt"), ("ship", "fn"), ("(self, feature):", "op")]),
-    (2, [("return", "kw"), (" feature.tested().cited().deployed()", "txt")]),
+    (1, [("def", "kw"), (" ", "txt"), ("handle", "fn"), ("(self, request):", "op")]),
+    (2, [("return", "kw"), (" self.validate(request).persist()", "txt")]),
 ]
+
+# Header diagram: a small backend architecture. name: (x, y, label)
+NODES = {
+    "client": (742, 84, "Client"),
+    "api": (896, 84, "FastAPI"),
+    "queue": (1050, 84, "Temporal"),
+    "db": (896, 214, "PostgreSQL"),
+    "work": (1050, 214, "Workers"),
+}
+EDGES = [("client", "api"), ("api", "queue"), ("queue", "work"), ("api", "db"), ("work", "db")]
 
 # ---------------------------------------------------------------- themes
 THEMES = {
@@ -58,22 +68,44 @@ SERIF = "Georgia, 'Times New Roman', serif"
 MONO = "ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
 
 
-def wave(t, x0, y0, w, h, n=46):
-    """A voice-waveform motif: rounded bars whose height follows two sines."""
-    gap = w / n
-    bars = []
-    for i in range(n):
-        a = 0.55 * math.sin(i * 0.33) + 0.35 * math.sin(i * 0.91 + 1.3) + 0.1 * math.sin(i * 2.1)
-        env = math.sin(math.pi * (i + 0.5) / n) ** 0.7
-        bh = max(6, abs(a) * env * h)
-        x = x0 + i * gap
-        op = 0.35 + 0.65 * env
-        col = t["accent"] if i % 7 else t["accent2"]
-        bars.append(
-            f'<rect x="{x:.1f}" y="{y0 - bh / 2:.1f}" width="{gap * 0.46:.1f}" height="{bh:.1f}" '
-            f'rx="{gap * 0.23:.1f}" fill="{col}" opacity="{op:.2f}"/>'
+BOX_W, BOX_H = 112, 46
+
+
+def diagram(t):
+    """Service boxes joined by edges, with a request dot travelling along each edge."""
+    def centre(n):
+        x, y, _ = NODES[n]
+        return x + BOX_W / 2, y + BOX_H / 2
+
+    def endpoints(a, b):
+        (ax, ay), (bx, by) = centre(a), centre(b)
+        if ay == by:  # horizontal: leave from the side facing the other box
+            s = 1 if bx > ax else -1
+            return ax + s * BOX_W / 2, ay, bx - s * BOX_W / 2, by
+        s = 1 if by > ay else -1
+        return ax, ay + s * BOX_H / 2, bx, by - s * BOX_H / 2
+
+    out = [
+        f'<defs><marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">'
+        f'<path d="M0 0 L10 5 L0 10 z" fill="{t["faint"]}"/></marker></defs>'
+    ]
+    for i, (a, b) in enumerate(EDGES):
+        x1, y1, x2, y2 = endpoints(a, b)
+        path = f"M{x1:.0f} {y1:.0f} L{x2:.0f} {y2:.0f}"
+        out.append(f'<path d="{path}" stroke="{t["faint"]}" stroke-width="1.6" fill="none" marker-end="url(#arr)"/>')
+        out.append(
+            f'<circle r="3.6" fill="{t["accent"]}"><animateMotion dur="2.4s" begin="{i * 0.45:.2f}s" '
+            f'repeatCount="indefinite" path="{path}"/></circle>'
         )
-    return "\n  ".join(bars)
+    for key, (x, y, label) in NODES.items():
+        hot = key == "api"
+        out.append(
+            f'<rect x="{x}" y="{y}" width="{BOX_W}" height="{BOX_H}" rx="10" '
+            f'fill="{t["pillbg"] if hot else t["card"]}" stroke="{t["accent"] if hot else t["border"]}" stroke-width="1.4"/>'
+            f'<text x="{x + BOX_W / 2}" y="{y + BOX_H / 2 + 5}" text-anchor="middle" font-family="{MONO}" '
+            f'font-size="14" font-weight="600" fill="{t["text"]}">{escape(label)}</text>'
+        )
+    return "\n  ".join(out)
 
 
 def header(t):
@@ -87,7 +119,7 @@ def header(t):
   <rect x="64" y="236" width="{pill_w:.0f}" height="40" rx="20" fill="{t['pillbg']}" stroke="{t['border']}"/>
   <circle cx="86" cy="256" r="5" fill="{t['accent']}"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
   <text x="102" y="261.5" font-family="{SANS}" font-size="15" font-weight="600" fill="{t['text']}">{escape(PILL)}</text>
-  {wave(t, 760, 160, 390, 190)}
+  {diagram(t)}
 </svg>
 """
 
@@ -102,7 +134,7 @@ def about(t):
             f'<text x="36" y="{y}" font-family="{SANS}" font-size="14" font-weight="600" fill="{t["muted"]}">{escape(label)}</text>'
             f'<text x="160" y="{y}" font-family="{SANS}" font-size="14.5" fill="{t["text"]}">{escape(value)}</text>'
         )
-        y += 48
+        y += 43
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-label="About">
   <rect x="1" y="1" width="{w - 2}" height="{h - 2}" rx="18" fill="{t['card']}" stroke="{t['border']}"/>
   <text x="36" y="54" font-family="{SANS}" font-size="13" font-weight="700" letter-spacing="2.6" fill="{t['accent']}">ABOUT</text>

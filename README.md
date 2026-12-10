@@ -1,12 +1,12 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srija998/srija998/main/assets/header-dark.svg" />
-  <img alt="Srija Chittaluru: Python, backend and generative AI" src="https://raw.githubusercontent.com/srija998/srija998/main/assets/header-light.svg" width="100%" />
+  <img alt="Srija Chittaluru: backend engineer, Python and PostgreSQL. Open to backend engineering roles." src="https://raw.githubusercontent.com/srija998/srija998/main/assets/header-light.svg" width="100%" />
 </picture>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=5EEAD4&center=true&vCenter=true&width=720&height=44&lines=Building+FastAPI+and+PostgreSQL+backends;Testing+chat+and+voice+AI+agents+before+release;RAG+that+cites+its+sources;LLM-as-a-Judge+%C2%B7+Structured+Outputs+%C2%B7+pgvector" />
-    <img alt="Building FastAPI and PostgreSQL backends" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=720&height=44&lines=Building+FastAPI+and+PostgreSQL+backends;Testing+chat+and+voice+AI+agents+before+release;RAG+that+cites+its+sources;LLM-as-a-Judge+%C2%B7+Structured+Outputs+%C2%B7+pgvector" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=5EEAD4&center=true&vCenter=true&width=720&height=44&lines=Designing+REST+APIs+with+FastAPI;PostgreSQL+schemas%2C+migrations+and+queries;Durable+async+workflows+with+Temporal;Open+to+backend+engineering+roles" />
+    <img alt="Designing REST APIs with FastAPI" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=21&duration=3000&pause=1000&color=0F766E&center=true&vCenter=true&width=720&height=44&lines=Designing+REST+APIs+with+FastAPI;PostgreSQL+schemas%2C+migrations+and+queries;Durable+async+workflows+with+Temporal;Open+to+backend+engineering+roles" />
   </picture>
 </p>
 
@@ -23,46 +23,47 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srija998/srija998/main/assets/about-dark.svg" />
-    <img alt="About: Python developer working on backend and generative AI. Now testing chat and voice AI agents before release. Builds FastAPI and PostgreSQL backends, LLM pipelines and RAG. B.Tech CSE (Data Science), CGPA 9.28. Open to backend and GenAI roles." src="https://raw.githubusercontent.com/srija998/srija998/main/assets/about-light.svg" width="49%" />
+    <img alt="About: backend engineer, Python first. Builds FastAPI services backed by PostgreSQL. Strengths: API design, async Python, durable workflows. Data: SQL, schema design, SQLAlchemy, Alembic. B.Tech CSE (Data Science), CGPA 9.28. Open to backend engineering roles." src="https://raw.githubusercontent.com/srija998/srija998/main/assets/about-light.svg" width="49%" />
   </picture>
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/srija998/srija998/main/assets/code-dark.svg" />
-    <img alt="class Srija: role Python Developer; backend FastAPI, PostgreSQL, Temporal, asyncio; genai RAG, LLM-as-a-Judge, Structured Outputs" src="https://raw.githubusercontent.com/srija998/srija998/main/assets/code-light.svg" width="49%" />
+    <img alt="class Srija: role Backend Engineer; languages Python, SQL, TypeScript; stack FastAPI, PostgreSQL, Temporal, Docker" src="https://raw.githubusercontent.com/srija998/srija998/main/assets/code-light.svg" width="49%" />
   </picture>
 </p>
 
 ### Featured projects
 
-| Project | What it does | Built with |
+| Project | Backend work | Built with |
 |---|---|---|
-| **[AgentShield](https://github.com/srija998/agent-shield-backend)** · [frontend](https://github.com/srija998/agent-shield-frontend) | Stress-tests chat and voice AI agents before release: generates adversarial test cases, scores replies with an LLM judge plus deterministic checks, and suggests fixes | FastAPI, PostgreSQL, Temporal, Next.js, Twilio |
-| **[DocCite](https://github.com/srija998/doccite)** | Answers questions about PDFs with citations to document, page and section; hybrid retrieval took exact-value hits from 3 to 12 of 12 | FastAPI, ChromaDB, BM25, OpenAI |
-| **[ReviewLens](https://github.com/srija998/reviewlens)** | Labels customer reviews with an LLM pipeline and answers questions through SQL, pgvector search or a glossary | FastAPI, React, pgvector, OpenAI |
-| **[MoneyMitra](https://github.com/srija998/moneymitra)** | Tax and finance app for salaried Indians: regime comparison, goals planner, FD/RD calculator (team of 4) | Next.js, FastAPI, PostgreSQL, Docker |
-| **[RouteWise](https://github.com/srija998/routewise)** | Triages support tickets into category, priority and team with schema-locked structured outputs; retries and a fallback mean no ticket is lost | FastAPI, OpenAI, PostgreSQL |
+| **[AgentShield](https://github.com/srija998/agent-shield-backend)** · [frontend](https://github.com/srija998/agent-shield-frontend) | Multi-tenant FastAPI + PostgreSQL platform for testing AI agents. Temporal workflows and asyncio run tests durably and concurrently; token auth and tenant-level data isolation; Alembic migrations; ~780 pytest tests | FastAPI, PostgreSQL, Temporal, SQLAlchemy, WebSockets, Docker |
+| **[ReviewLens](https://github.com/srija998/reviewlens)** | Batch pipeline that processes customer reviews with validation, per-row retries and a fallback so no row is dropped. Its text-to-SQL endpoint runs on a read-only, time- and row-limited connection | FastAPI, PostgreSQL, pgvector, React |
+| **[DocCite](https://github.com/srija998/doccite)** | Document Q&A API with hybrid search (vector + BM25, rank fusion) that returns answers cited to document, page and section; 58 tests that run without an API key | FastAPI, ChromaDB, BM25, Pytest |
+| **[RouteWise](https://github.com/srija998/routewise)** | Ticket-triage service: schema-validated classification, 3 retries and a deterministic fallback; only valid tickets are written to PostgreSQL | FastAPI, PostgreSQL, OpenAI |
+| **[MoneyMitra](https://github.com/srija998/moneymitra)** | Team-of-4 tax and finance app; set up the Next.js / FastAPI / Docker project and built the goals planner and FD/RD calculator | FastAPI, PostgreSQL, Next.js, Docker |
 
 ### Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,ts,java,c&perline=12" height="44" alt="Python, TypeScript, Java, C" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,postgres,mysql,docker,githubactions&perline=12" height="44" alt="Python, FastAPI, PostgreSQL, MySQL, Docker, GitHub Actions" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,tailwind,postgres,mysql&perline=12" height="44" alt="FastAPI, React, Next.js, Tailwind, PostgreSQL, MySQL" />
+  <img src="https://skillicons.dev/icons?i=ts,java,c,nextjs,react,tailwind&perline=12" height="44" alt="TypeScript, Java, C, Next.js, React, Tailwind" />
   <br/>
-  <img src="https://skillicons.dev/icons?i=docker,githubactions,git,github,vscode&perline=12" height="44" alt="Docker, GitHub Actions, Git, GitHub, VS Code" />
+  <img src="https://skillicons.dev/icons?i=git,github,vscode&perline=12" height="44" alt="Git, GitHub, VS Code" />
 </p>
 
 <p>
+  <img alt="REST APIs" src="https://img.shields.io/badge/REST%20APIs-E0F5F1?style=flat-square" />
+  <img alt="asyncio" src="https://img.shields.io/badge/asyncio-E0F5F1?style=flat-square&logo=python&logoColor=0d1414" />
+  <img alt="SQLAlchemy" src="https://img.shields.io/badge/SQLAlchemy-E0F5F1?style=flat-square&logo=sqlalchemy&logoColor=0d1414" />
+  <img alt="Alembic" src="https://img.shields.io/badge/Alembic-E0F5F1?style=flat-square" />
+  <img alt="Pydantic" src="https://img.shields.io/badge/Pydantic-E0F5F1?style=flat-square&logo=pydantic&logoColor=0d1414" />
+  <img alt="Temporal" src="https://img.shields.io/badge/Temporal-E0F5F1?style=flat-square&logo=temporal&logoColor=0d1414" />
+  <img alt="WebSockets" src="https://img.shields.io/badge/WebSockets-E0F5F1?style=flat-square" />
+  <img alt="Docker Compose" src="https://img.shields.io/badge/Docker%20Compose-E0F5F1?style=flat-square&logo=docker&logoColor=0d1414" />
+  <img alt="Pytest" src="https://img.shields.io/badge/Pytest-E0F5F1?style=flat-square&logo=pytest&logoColor=0d1414" />
+  <img alt="pgvector" src="https://img.shields.io/badge/pgvector-E0F5F1?style=flat-square" />
   <img alt="OpenAI API" src="https://img.shields.io/badge/OpenAI%20API-E0F5F1?style=flat-square&logo=openai&logoColor=0d1414" />
   <img alt="RAG" src="https://img.shields.io/badge/RAG-E0F5F1?style=flat-square" />
-  <img alt="LLM-as-a-Judge" src="https://img.shields.io/badge/LLM--as--a--Judge-E0F5F1?style=flat-square" />
-  <img alt="Structured Outputs" src="https://img.shields.io/badge/Structured%20Outputs-E0F5F1?style=flat-square" />
-  <img alt="pgvector" src="https://img.shields.io/badge/pgvector-E0F5F1?style=flat-square" />
-  <img alt="ChromaDB" src="https://img.shields.io/badge/ChromaDB-E0F5F1?style=flat-square" />
-  <img alt="Temporal" src="https://img.shields.io/badge/Temporal-E0F5F1?style=flat-square&logo=temporal&logoColor=0d1414" />
-  <img alt="Twilio" src="https://img.shields.io/badge/Twilio-E0F5F1?style=flat-square&logo=twilio&logoColor=0d1414" />
-  <img alt="Pytest" src="https://img.shields.io/badge/Pytest-E0F5F1?style=flat-square&logo=pytest&logoColor=0d1414" />
-  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-E0F5F1?style=flat-square" />
-  <img alt="Streamlit" src="https://img.shields.io/badge/Streamlit-E0F5F1?style=flat-square&logo=streamlit&logoColor=0d1414" />
 </p>
 
 ### GitHub
@@ -92,4 +93,4 @@
   </picture>
 </p>
 
-<p align="center"><i>“If it isn't tested, it isn't done.”</i></p>
+<p align="center"><i>“Clear APIs, clean data, quiet on-call.”</i></p>
