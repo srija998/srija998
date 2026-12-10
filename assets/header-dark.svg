@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Srija Chittaluru">
+  <rect x="1" y="1" width="1198" height="318" rx="22" fill="#0f1919" stroke="#1f3533"/>
+  <text x="64" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#5eead4">PYTHON  ·  BACKEND  ·  GENERATIVE AI</text>
+  <text x="62" y="168" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" fill="#e6f2ef">Srija Chittaluru</text>
+  <text x="64" y="212" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#8fa8a3">B.Tech CSE (Data Science)  ·  R.V.R. &amp; J.C. College of Engineering</text>
+  <rect x="64" y="236" width="409" height="40" rx="20" fill="#123330" stroke="#1f3533"/>
+  <circle cx="86" cy="256" r="5" fill="#5eead4"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+  <text x="102" y="261.5" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#e6f2ef">Building LLM apps, RAG and AI-agent testing</text>
+  <rect x="760.0" y="157.0" width="3.9" height="6.0" rx="1.9" fill="#2dd4bf" opacity="0.41"/>
+  <rect x="768.5" y="149.5" width="3.9" height="21.0" rx="1.9" fill="#5eead4" opacity="0.48"/>
+  <rect x="777.0" y="152.9" width="3.9" height="14.2" rx="1.9" fill="#5eead4" opacity="0.54"/>
+  <rect x="785.4" y="153.4" width="3.9" height="13.2" rx="1.9" fill="#5eead4" opacity="0.59"/>
+  <rect x="793.9" y="148.6" width="3.9" height="22.8" rx="1.9" fill="#5eead4" opacity="0.63"/>
+  <rect x="802.4" y="145.2" width="3.9" height="29.5" rx="1.9" fill="#5eead4" opacity="0.67"/>
+  <rect x="810.9" y="124.8" width="3.9" height="70.3" rx="1.9" fill="#5eead4" opacity="0.71"/>
+  <rect x="819.3" y="111.8" width="3.9" height="96.3" rx="1.9" fill="#2dd4bf" opacity="0.74"/>
+  <rect x="827.8" y="132.7" width="3.9" height="54.6" rx="1.9" fill="#5eead4" opacity="0.78"/>
+  <rect x="836.3" y="154.9" width="3.9" height="10.2" rx="1.9" fill="#5eead4" opacity="0.81"/>
+  <rect x="844.8" y="139.3" width="3.9" height="41.5" rx="1.9" fill="#5eead4" opacity="0.83"/>
+  <rect x="853.3" y="109.3" width="3.9" height="101.4" rx="1.9" fill="#5eead4" opacity="0.86"/>
+  <rect x="861.7" y="120.0" width="3.9" height="80.1" rx="1.9" fill="#5eead4" opacity="0.88"/>
+  <rect x="870.2" y="141.2" width="3.9" height="37.6" rx="1.9" fill="#5eead4" opacity="0.90"/>
+  <rect x="878.7" y="135.7" width="3.9" height="48.5" rx="1.9" fill="#2dd4bf" opacity="0.92"/>
+  <rect x="887.2" y="135.4" width="3.9" height="49.3" rx="1.9" fill="#5eead4" opacity="0.94"/>
+  <rect x="895.7" y="121.5" width="3.9" height="77.0" rx="1.9" fill="#5eead4" opacity="0.96"/>
+  <rect x="904.1" y="93.2" width="3.9" height="133.6" rx="1.9" fill="#5eead4" opacity="0.97"/>
+  <rect x="912.6" y="114.3" width="3.9" height="91.3" rx="1.9" fill="#5eead4" opacity="0.98"/>
+  <rect x="921.1" y="157.0" width="3.9" height="6.0" rx="1.9" fill="#5eead4" opacity="0.99"/>
+  <rect x="929.6" y="132.6" width="3.9" height="54.8" rx="1.9" fill="#5eead4" opacity="0.99"/>
+  <rect x="938.0" y="94.4" width="3.9" height="131.2" rx="1.9" fill="#2dd4bf" opacity="1.00"/>
+  <rect x="946.5" y="88.5" width="3.9" height="143.1" rx="1.9" fill="#5eead4" opacity="1.00"/>
+  <rect x="955.0" y="126.2" width="3.9" height="67.6" rx="1.9" fill="#5eead4" opacity="1.00"/>
+  <rect x="963.5" y="137.0" width="3.9" height="46.0" rx="1.9" fill="#5eead4" opacity="1.00"/>
+  <rect x="972.0" y="133.9" width="3.9" height="52.1" rx="1.9" fill="#5eead4" opacity="0.99"/>
+  <rect x="980.4" y="136.0" width="3.9" height="48.1" rx="1.9" fill="#5eead4" opacity="0.99"/>
+  <rect x="988.9" y="112.1" width="3.9" height="95.7" rx="1.9" fill="#5eead4" opacity="0.98"/>
+  <rect x="997.4" y="112.3" width="3.9" height="95.3" rx="1.9" fill="#2dd4bf" opacity="0.97"/>
+  <rect x="1005.9" y="157.0" width="3.9" height="6.0" rx="1.9" fill="#5eead4" opacity="0.96"/>
+  <rect x="1014.3" y="130.1" width="3.9" height="59.9" rx="1.9" fill="#5eead4" opacity="0.94"/>
+  <rect x="1022.8" y="105.5" width="3.9" height="109.0" rx="1.9" fill="#5eead4" opacity="0.92"/>
+  <rect x="1031.3" y="88.2" width="3.9" height="143.7" rx="1.9" fill="#5eead4" opacity="0.90"/>
+  <rect x="1039.8" y="116.5" width="3.9" height="87.1" rx="1.9" fill="#5eead4" opacity="0.88"/>
+  <rect x="1048.3" y="144.8" width="3.9" height="30.4" rx="1.9" fill="#5eead4" opacity="0.86"/>
+  <rect x="1056.7" y="144.6" width="3.9" height="30.7" rx="1.9" fill="#2dd4bf" opacity="0.83"/>
+  <rect x="1065.2" y="149.2" width="3.9" height="21.6" rx="1.9" fill="#5eead4" opacity="0.81"/>
+  <rect x="1073.7" y="143.9" width="3.9" height="32.2" rx="1.9" fill="#5eead4" opacity="0.78"/>
+  <rect x="1082.2" y="134.1" width="3.9" height="51.8" rx="1.9" fill="#5eead4" opacity="0.74"/>
+  <rect x="1090.7" y="155.3" width="3.9" height="9.5" rx="1.9" fill="#5eead4" opacity="0.71"/>
+  <rect x="1099.1" y="141.2" width="3.9" height="37.6" rx="1.9" fill="#5eead4" opacity="0.67"/>
+  <rect x="1107.6" y="134.0" width="3.9" height="52.0" rx="1.9" fill="#5eead4" opacity="0.63"/>
+  <rect x="1116.1" y="129.1" width="3.9" height="61.8" rx="1.9" fill="#2dd4bf" opacity="0.59"/>
+  <rect x="1124.6" y="139.1" width="3.9" height="41.8" rx="1.9" fill="#5eead4" opacity="0.54"/>
+  <rect x="1133.0" y="155.3" width="3.9" height="9.5" rx="1.9" fill="#5eead4" opacity="0.48"/>
+  <rect x="1141.5" y="157.0" width="3.9" height="6.0" rx="1.9" fill="#5eead4" opacity="0.41"/>
+</svg>
